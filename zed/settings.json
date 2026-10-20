@@ -1,45 +1,82 @@
 {
     /* appearance: editor */
+    "ui_font_weight": 400.0,
+    "git_panel": {
+        "dock": "right",
+    },
+    "language_models": {
+        "anthropic_compatible": {
+            "Bonzai": {
+                "api_url": "https://connect.iobonzai.com/",
+                "available_models": [
+                    {
+                        "name": "claude-sonnet-4-5",
+                        "max_tokens": 200000,
+                        "max_output_tokens": 32000,
+                        "extra_beta_headers": [],
+                        "capabilities": {
+                            "tools": true,
+                            "images": false,
+                            "prompt_caching": false,
+                        },
+                    },
+                ],
+            },
+        },
+    },
+    "agent": {
+        "notify_when_agent_waiting": "never",
+        "enable_feedback": false,
+        "dock": "left",
+        "default_model": {
+            "provider": "Bonzai",
+            "model": "claude-sonnet-4-5",
+            "enable_thinking": false,
+        },
+        "threads_sidebar": {
+            "auto_open": false,
+            "position": null,
+        },
+        "favorite_models": [],
+        "model_parameters": [],
+    },
+    "edit_predictions": {
+        "provider": "none",
+    },
     "theme": "Jellybeans",
     "buffer_font_family": "mononoki",
-    "buffer_font_size": 28,
+    "buffer_font_size": 18,
     "cursor_blink": false,
     "hide_mouse": "never",
     "middle_click_paste": false,
     "use_system_prompts": false,
-    "tab_size": 4,
-    "ui_font_size": 24,
-    "ui_font_family": "mononoki",
+    "tab_size": 2,
+    "ui_font_size": 20.0,
+    "ui_font_family": "Nunito",
     "file_finder": { "modal_max_width": "medium" },
     "soft_wrap": "editor_width",
 
     /* config */
-    "disable_ai": true,
     "vim_mode": true,
     "telemetry": { "metrics": false, "diagnostics": false },
-    "features": { "edit_prediction_provider": "none" },
 
     /* appearance: bars */
     "tab_bar": {
         "show_tab_bar_buttons": false,
-        "show_nav_history_buttons": false
+        "show_nav_history_buttons": false,
     },
     "tabs": {
-        "file_icons": true
+        "file_icons": true,
     },
 
     "toolbar": { "breadcrumbs": false, "quick_actions": false },
-    "scrollbar": { "show": "never" },
     "title_bar": { "show_sign_in": false },
 
     /* appearance: panels */
-    "project_panel": { "button": false, "dock": "right", "git_status": true },
-    "git_panel": { "button": false, "dock": null },
-    "outline_panel": { "button": false, "dock": null },
-    "notification_panel": { "button": false, "dock": null },
-    "collaboration_panel": { "button": false, "dock": null },
-    "diagnostics": { "button": false, "dock": null },
-    "search": { "button": false, "dock": null },
-    "terminal": { "button": false },
-    "agent": { "version": "1", "button": false, "dock": null }
+    "project_panel": { "button": true, "dock": "right", "git_status": true },
+    "collaboration_panel": { "dock": "right", "button": false },
+    "outline_panel": { "dock": "right", "button": false },
+    "search": { "include_ignored": false,
+                "button": false },
+    "diagnostics": { "button": false },
 }

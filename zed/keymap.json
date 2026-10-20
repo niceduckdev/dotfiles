@@ -13,9 +13,10 @@
     },
     {
         "bindings": {
-            "alt-j": "menu::SelectNext",
-            "alt-k": "menu::SelectPrevious",
-            "ctrl-b": "workspace::ToggleRightDock",
+            "ctrl-j": "menu::SelectNext",
+            "ctrl-k": "menu::SelectPrevious",
+            "cmd-n": "workspace::ToggleLeftDock",
+            "cmd-b": "workspace::ToggleRightDock",
             "ctrl-t": null
         }
     },

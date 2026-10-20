@@ -4,15 +4,14 @@ PS1='$(basename "$(dirname "$PWD")")/$(basename "$PWD")$(git rev-parse --is-insi
 clear
 
 # aliases
-alias ls="eza -l"
+alias ls="eza -l -a"
 alias tree="eza --tree"
 alias vim="nvim"
 alias fzf="fzf --bind 'alt-j:down,alt-k:up'"
 alias fcd="find . -type d | fzf"
-alias poweroff="systemctl poweroff"
-alias nmrestart="sudo systemctl restart NetworkManager"
-alias semesters='setup-for-college semesters | fzf | xargs -r setup-for-college semesters'
-alias courses='setup-for-college courses | fzf | xargs -r setup-for-college courses'
+alias npm="pnpm"
+alias clear='printf "\033[2J\033[3J\033[H"'
+alias python="python3.14"
 
 # editor
 export EDITOR="nvim"
@@ -43,8 +42,5 @@ setopt SHARE_HISTORY
 # zcomp file dump
 export ZSH_COMPDUMP=$HOME/.zsh/.zcompdump-$HOST
 
-# tty autostart
-if [[ -z $DISPLAY ]] && [[ $(tty) = /dev/tty1 ]]; then
-	export XCURSOR_SIZE=32
-	exec sway
-fi
+# atlassian
+export ATLASSIAN_EMAIL="kaj.botty@iodigital.com"

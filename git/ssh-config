@@ -1,0 +1,20 @@
+Host personal.github.com
+    HostName github.com
+    AddKeysToAgent yes
+    UseKeychain yes
+    IdentityFile ~/.ssh/personal-git-key
+    IdentitiesOnly yes
+
+Host work.github.com
+	HostName github.com
+	AddKeysToAgent yes
+	UseKeychain yes
+	IdentityFile ~/.ssh/work-git-key
+	IdentitiesOnly yes
+
+Host work.gitlab.com 
+	HostName gitlab.hosted-tools.com
+	AddKeysToAgent yes
+	UseKeychain yes
+	IdentityFile ~/.ssh/work-git-key
+	IdentitiesOnly yes

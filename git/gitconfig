@@ -1,0 +1,8 @@
+[init]
+	defaultBranch = main
+
+[includeIf "gitdir:/Users/kaj.botty/Work/"]
+	path = /Users/kaj.botty/.gitconfig-work
+
+[includeIf "gitdir:/Users/kaj.botty/Personal/"]
+	path = /Users/kaj.botty/.gitconfig-personal

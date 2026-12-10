@@ -20,8 +20,8 @@ export VISUAL="nvim"
 # keybindings
 bindkey "^[[3~" delete-char
 bindkey "^[h" backward-char
-bindkey "^[j" down-line-or-history
-bindkey "^[k" up-line-or-history
+bindkey "^J" down-line-or-history
+bindkey "^K" up-line-or-history
 bindkey "^[l" forward-char
 
 # open file picker
@@ -44,3 +44,6 @@ export ZSH_COMPDUMP=$HOME/.zsh/.zcompdump-$HOST
 
 # atlassian
 export ATLASSIAN_EMAIL="kaj.botty@iodigital.com"
+
+# direnv
+eval "$(direnv hook zsh)"

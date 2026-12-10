@@ -1,9 +1,0 @@
-[user]
-	email = bottykaj@gmail.com
-	name = niceduckdev
-
-[init]
-	defaultBranch = main
-
-[includeIf "gitdir:/Users/kaj.botty/projects/"]
-	path = /Users/kaj.botty/.gitconfig-io

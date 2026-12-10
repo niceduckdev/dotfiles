@@ -1,82 +1,117 @@
 {
-    /* appearance: editor */
-    "ui_font_weight": 400.0,
-    "git_panel": {
-        "dock": "right",
-    },
-    "language_models": {
-        "anthropic_compatible": {
-            "Bonzai": {
-                "api_url": "https://connect.iobonzai.com/",
-                "available_models": [
-                    {
-                        "name": "claude-sonnet-4-5",
-                        "max_tokens": 200000,
-                        "max_output_tokens": 32000,
-                        "extra_beta_headers": [],
-                        "capabilities": {
-                            "tools": true,
-                            "images": false,
-                            "prompt_caching": false,
-                        },
-                    },
-                ],
+  /* appearance: editor */
+  "icon_theme": "Zed (Default)",
+  "ui_font_weight": 400.0,
+  "theme": "Jellybeans",
+  "buffer_font_family": "mononoki",
+  "buffer_font_size": 18,
+  "cursor_blink": false,
+  "hide_mouse": "never",
+  "middle_click_paste": false,
+  "use_system_prompts": false,
+  "tab_size": 2,
+  "ui_font_size": 20.0,
+  "ui_font_family": "Nunito",
+  "file_finder": { "modal_max_width": "medium" },
+  "soft_wrap": "editor_width",
+
+  /* llm */
+  "language_models": {
+    "anthropic_compatible": {
+      "bonzai-nokia": {
+        "api_url": "https://connect.iobonzai.com/",
+        "available_models": [
+          {
+            "display_name": "Sonnet 5.5 (Nokia)",
+            "name": "claude-sonnet-5-5",
+            "max_tokens": 200000,
+            "max_output_tokens": 32000,
+            "extra_beta_headers": [],
+            "capabilities": {
+              "tools": true,
+              "images": false,
+              "prompt_caching": false,
             },
-        },
+          },
+        ],
+      },
+      "bonzai-wygwam": {
+        "api_url": "https://connect.iobonzai.com/",
+        "available_models": [
+          {
+            "display_name": "Sonnet 5.5 (Wygwam)",
+            "name": "claude-sonnet-5-5",
+            "max_tokens": 200000,
+            "max_output_tokens": 32000,
+            "extra_beta_headers": [],
+            "capabilities": {
+              "tools": true,
+              "images": false,
+              "prompt_caching": false,
+            },
+          },
+        ],
+      },
+      "bonzai-nalo": {
+        "api_url": "https://connect.iobonzai.com/",
+        "available_models": [
+          {
+            "display_name": "Sonnet 5.5 (NaLo)",
+            "name": "claude-sonnet-5-5",
+            "max_tokens": 200000,
+            "max_output_tokens": 32000,
+            "extra_beta_headers": [],
+            "capabilities": {
+              "tools": true,
+              "images": false,
+              "prompt_caching": false,
+            },
+          },
+        ],
+      },
     },
-    "agent": {
-        "notify_when_agent_waiting": "never",
-        "enable_feedback": false,
-        "dock": "left",
-        "default_model": {
-            "provider": "Bonzai",
-            "model": "claude-sonnet-4-5",
-            "enable_thinking": false,
-        },
-        "threads_sidebar": {
-            "auto_open": false,
-            "position": null,
-        },
-        "favorite_models": [],
-        "model_parameters": [],
+  },
+  "agent": {
+    "default_model": {
+      "provider": "bonzai-nalo",
+      "model": "claude-sonnet-5-5",
+      "enable_thinking": false
     },
-    "edit_predictions": {
-        "provider": "none",
+    "show_turn_stats": true,
+    "notify_when_agent_waiting": "never",
+    "enable_feedback": false,
+    "dock": "left",
+    "threads_sidebar": {
+      "auto_open": false,
+      "position": "left",
     },
-    "theme": "Jellybeans",
-    "buffer_font_family": "mononoki",
-    "buffer_font_size": 18,
-    "cursor_blink": false,
-    "hide_mouse": "never",
-    "middle_click_paste": false,
-    "use_system_prompts": false,
-    "tab_size": 2,
-    "ui_font_size": 20.0,
-    "ui_font_family": "Nunito",
-    "file_finder": { "modal_max_width": "medium" },
-    "soft_wrap": "editor_width",
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "edit_predictions": {
+    "provider": "none",
+  },
 
-    /* config */
-    "vim_mode": true,
-    "telemetry": { "metrics": false, "diagnostics": false },
+  /* config */
+  "vim_mode": true,
+  "telemetry": { "metrics": false, "diagnostics": false },
 
-    /* appearance: bars */
-    "tab_bar": {
-        "show_tab_bar_buttons": false,
-        "show_nav_history_buttons": false,
-    },
-    "tabs": {
-        "file_icons": true,
-    },
+  /* appearance: bars */
+  "tab_bar": {
+    "show_tab_bar_buttons": false,
+    "show_nav_history_buttons": false,
+  },
+  "tabs": {
+    "file_icons": false,
+  },
+  "toolbar": { "breadcrumbs": false, "quick_actions": false },
+  "title_bar": { "show_sign_in": false },
 
-    "toolbar": { "breadcrumbs": false, "quick_actions": false },
-    "title_bar": { "show_sign_in": false },
-
-    /* appearance: panels */
-    "project_panel": { "button": true, "dock": "right", "git_status": true },
-    "collaboration_panel": { "dock": "right", "button": false },
-    "outline_panel": { "dock": "right", "button": false },
-    "search": { "include_ignored": false,
-                "button": false },
-    "diagnostics": { "button": false },
+  /* appearance: panels */
+  "project_panel": { "button": true, "dock": "right", "git_status": true },
+  "collaboration_panel": { "button": false },
+  "outline_panel": { "button": false },
+  "search": { "include_ignored": true, "button": false },
+  "diagnostics": { "button": false },
+  "git_panel": { "dock": "right" },
 }

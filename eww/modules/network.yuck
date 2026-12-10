@@ -1,7 +1,0 @@
-(defpoll network :interval "10s" "bar-modules network")
-(defwidget network []
-   	(box :class "module" :space-evenly "false" :spacing "10"
-		(label :text "net" :class "accent")
-       	(label :text network)
-    )
-)

@@ -15,6 +15,25 @@
   "file_finder": { "modal_max_width": "medium" },
   "soft_wrap": "editor_width",
 
+  /* appearance: panels */
+  "project_panel": { "button": true, "dock": "right", "git_status": true },
+  "collaboration_panel": { "button": false },
+  "outline_panel": { "button": false },
+  "search": { "include_ignored": true, "button": false },
+  "diagnostics": { "button": false },
+  "git_panel": { "dock": "right" },
+
+  /* appearance: bars */
+  "tab_bar": {
+    "show_tab_bar_buttons": false,
+    "show_nav_history_buttons": false,
+  },
+  "tabs": {
+    "file_icons": false,
+  },
+  "toolbar": { "breadcrumbs": false, "quick_actions": false },
+  "title_bar": { "show_sign_in": false },
+
   /* llm */
   "language_models": {
     "anthropic_compatible": {
@@ -73,9 +92,9 @@
   },
   "agent": {
     "default_model": {
-      "provider": "bonzai-nalo",
+      "provider": "bonzai-nokia",
       "model": "claude-sonnet-5-5",
-      "enable_thinking": false
+      "enable_thinking": false,
     },
     "show_turn_stats": true,
     "notify_when_agent_waiting": "never",
@@ -95,23 +114,4 @@
   /* config */
   "vim_mode": true,
   "telemetry": { "metrics": false, "diagnostics": false },
-
-  /* appearance: bars */
-  "tab_bar": {
-    "show_tab_bar_buttons": false,
-    "show_nav_history_buttons": false,
-  },
-  "tabs": {
-    "file_icons": false,
-  },
-  "toolbar": { "breadcrumbs": false, "quick_actions": false },
-  "title_bar": { "show_sign_in": false },
-
-  /* appearance: panels */
-  "project_panel": { "button": true, "dock": "right", "git_status": true },
-  "collaboration_panel": { "button": false },
-  "outline_panel": { "button": false },
-  "search": { "include_ignored": true, "button": false },
-  "diagnostics": { "button": false },
-  "git_panel": { "dock": "right" },
 }
